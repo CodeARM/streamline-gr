@@ -79,7 +79,7 @@ export default function QuizPage() {
           <p className="text-sm text-navy/60 leading-relaxed mb-8">{profile.summary}</p>
 
           <h2 className="font-medium text-sm text-navy mb-4 uppercase tracking-wide text-[11px]">
-            Five things you can start this week
+            Things you can start this week
           </h2>
 
           <div className="space-y-3 mb-10">
